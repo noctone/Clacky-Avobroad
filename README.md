@@ -2,6 +2,7 @@
 
 A comprehensive Web2 platform connecting avocado farmers and buyers with AI-powered quality certification, secure escrow transactions, and market insights.
 
+Here's a link to the app:https://5173-c960320d6ff2-web.clackypaas.com/https://5173-c960320d6ff2-web.clackypaas.com/ 
 ## 🌟 Features
 
 ### For Farmers
